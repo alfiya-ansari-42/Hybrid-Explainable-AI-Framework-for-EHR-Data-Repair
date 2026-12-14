@@ -1,0 +1,29 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python environment and cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node dependencies and build output
+node_modules/
+**/node_modules/
+frontend/dist/
+
+# Generated data and reports
+outputs/
+reports/
+backend/data/uploads/
+backend/data/temp/
+backend/data/outputs/
+backend/data/reports/
+
+# Local system and editor files
+.DS_Store
+.ipynb_checkpoints/
+.vscode/

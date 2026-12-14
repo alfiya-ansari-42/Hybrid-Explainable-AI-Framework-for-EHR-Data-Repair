@@ -1,0 +1,476 @@
+/* =========================================================
+   Thesis Data Quality & Repair System
+   Application-level styles
+   ========================================================= */
+
+/* ---------- Global layout helpers ---------- */
+
+.app-shell {
+  min-height: 100vh;
+  width: 100%;
+}
+
+.page-container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.page-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.page-header-content {
+  min-width: 0;
+}
+
+.page-title {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+
+.page-description {
+  margin: 8px 0 0;
+  max-width: 800px;
+  color: var(--muted-foreground);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* ---------- Cards ---------- */
+
+.app-card {
+  background: var(--card);
+  color: var(--card-foreground);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 8px 24px rgb(37 99 235 / 6%);
+}
+
+.app-card-header {
+  padding: 20px 24px;
+  border-bottom: 1px solid var(--border);
+}
+
+.app-card-content {
+  padding: 24px;
+}
+
+.app-card-title {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.app-card-description {
+  margin: 6px 0 0;
+  color: var(--muted-foreground);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* ---------- Responsive grids ---------- */
+
+.app-grid {
+  display: grid;
+  gap: 20px;
+}
+
+.app-grid-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.app-grid-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.app-grid-4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+/* ---------- Flex utilities ---------- */
+
+.app-flex {
+  display: flex;
+}
+
+.app-flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.app-flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.app-flex-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* ---------- Status badges ---------- */
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  padding: 4px 9px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--muted);
+  color: var(--foreground);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.status-badge-success {
+  border-color: color-mix(in oklch, var(--primary) 30%, var(--border));
+  background: color-mix(in oklch, var(--primary) 8%, var(--background));
+}
+
+.status-badge-warning {
+  border-color: color-mix(in oklch, var(--destructive) 30%, var(--border));
+  background: color-mix(in oklch, var(--destructive) 8%, var(--background));
+}
+
+.status-badge-muted {
+  color: var(--muted-foreground);
+}
+
+/* ---------- Data tables ---------- */
+
+.data-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+
+.data-table {
+  width: 100%;
+  min-width: 700px;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.data-table th {
+  padding: 12px 14px;
+  background: var(--muted);
+  color: var(--foreground);
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.data-table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+}
+
+.data-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.data-table tbody tr:hover {
+  background: color-mix(in oklch, var(--muted) 45%, transparent);
+}
+
+/* ---------- Empty states ---------- */
+
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 180px;
+  padding: 32px 20px;
+  text-align: center;
+  color: var(--muted-foreground);
+}
+
+.empty-state-title {
+  margin: 0 0 6px;
+  color: var(--foreground);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.empty-state-description {
+  margin: 0;
+  max-width: 560px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* ---------- Error / alert messages ---------- */
+
+.app-alert {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 14px 16px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.app-alert-error {
+  border-color: color-mix(in oklch, var(--destructive) 35%, var(--border));
+  background: color-mix(in oklch, var(--destructive) 8%, var(--background));
+}
+
+.app-alert-success {
+  border-color: color-mix(in oklch, var(--primary) 30%, var(--border));
+  background: color-mix(in oklch, var(--primary) 8%, var(--background));
+}
+
+/* ---------- Form helpers ---------- */
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.form-label {
+  color: var(--foreground);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.form-help {
+  color: var(--muted-foreground);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* ---------- Monospace / data values ---------- */
+
+.data-value {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    "Liberation Mono", "Courier New", monospace;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.value-before {
+  color: var(--destructive);
+}
+
+.value-after {
+  color: var(--foreground);
+  font-weight: 600;
+}
+
+/* ---------- Workflow content ---------- */
+
+.workflow-section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.workflow-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+/* ---------- Metric cards ---------- */
+
+.metric-card {
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--card);
+}
+
+.metric-label {
+  margin: 0;
+  color: var(--muted-foreground);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.metric-value {
+  margin: 8px 0 0;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.metric-description {
+  margin: 6px 0 0;
+  color: var(--muted-foreground);
+  font-size: 12px;
+}
+
+/* ---------- Scroll containers ---------- */
+
+.scroll-container {
+  overflow: auto;
+}
+
+.horizontal-scroll {
+  overflow-x: auto;
+}
+
+.vertical-scroll {
+  overflow-y: auto;
+}
+
+/* ---------- Utility ---------- */
+
+.text-muted {
+  color: var(--muted-foreground);
+}
+
+.text-center {
+  text-align: center;
+}
+
+.text-right {
+  text-align: right;
+}
+
+.truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ---------- Responsive behavior ---------- */
+
+@media (max-width: 1200px) {
+  .app-grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .page-container {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 900px) {
+  .app-grid-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .page-header {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 640px) {
+  .page-container {
+    padding: 16px;
+  }
+
+  .page-title {
+    font-size: 23px;
+  }
+
+  .app-grid-2,
+  .app-grid-3,
+  .app-grid-4 {
+    grid-template-columns: 1fr;
+  }
+
+  .app-card-header,
+  .app-card-content {
+    padding: 16px;
+  }
+
+  .app-flex-between {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .workflow-actions {
+    flex-direction: column-reverse;
+    align-items: stretch;
+  }
+}
+/* ---------- Colorful project accents ---------- */
+
+.page-title {
+  color: var(--foreground);
+}
+
+.page-title::after {
+  content: "";
+  display: block;
+  width: 56px;
+  height: 4px;
+  margin-top: 10px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, oklch(0.58 0.20 255), oklch(0.67 0.18 155), oklch(0.63 0.20 285));
+}
+
+.app-card {
+  transition: border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+}
+
+.app-card:hover {
+  border-color: color-mix(in oklch, var(--primary) 20%, var(--border));
+  box-shadow: 0 10px 28px rgb(37 99 235 / 8%);
+}
+
+.metric-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.metric-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 3px;
+  background: linear-gradient(90deg, oklch(0.58 0.20 255), oklch(0.67 0.18 155), oklch(0.63 0.20 285));
+}
+
+.data-table th {
+  background: color-mix(in oklch, var(--primary) 7%, var(--muted));
+  color: color-mix(in oklch, var(--primary) 80%, var(--foreground));
+}
+
+.data-table tbody tr:hover {
+  background: color-mix(in oklch, var(--primary) 5%, var(--background));
+}
+
+.app-alert-success {
+  border-color: color-mix(in oklch, oklch(0.67 0.18 155) 40%, var(--border));
+  background: color-mix(in oklch, oklch(0.67 0.18 155) 10%, var(--background));
+}
+
+.app-alert-error {
+  border-color: color-mix(in oklch, var(--destructive) 40%, var(--border));
+  background: color-mix(in oklch, var(--destructive) 9%, var(--background));
+}
+
+.value-after {
+  color: oklch(0.52 0.16 155);
+}

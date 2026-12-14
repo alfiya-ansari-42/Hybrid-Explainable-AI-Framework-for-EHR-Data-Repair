@@ -1,0 +1,85 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Node.js dependencies
+node_modules/
+
+# Build files
+dist/
+build/
+
+# Logs
+*.log
+
+# Test and coverage files
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE settings
+.vscode/
+
+# Temporary files
+*.tmp
+*.bak
+
+
+# Generated project outputs
+outputs/
+reports/
+
+# Nested dependencies
+**/node_modules/
+
+# macOS metadata (all directories)
+.DS_Store
+
+
+# API keys and credentials
+*.pem
+*.key
+*credentials*.json
+secrets/
+private/
+
+# Generated and sensitive data
+*.sqlite
+*.db
+*.parquet
+
+# Project-specific
+.agents/
+.ipynb_checkpoints/
+
+# Backend generated outputs and uploads
+backend/outputs/
+backend/data/
+
+# Stray root-level Node files (the frontend has its own package.json)
+/package.json
+/package-lock.json
+/python_files.txt
+
+# Archives
+*.zip
+__MACOSX/
